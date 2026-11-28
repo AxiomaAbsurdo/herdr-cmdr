@@ -1,0 +1,90 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "/home/axioma/.treehouse/herdr-cmdr-88ff3a/3/herdr-cmdr",
+  "unit": "units/usage/",
+  "language": "ts",
+  "kind": "napi",
+  "crate_name": "usage-rs",
+  "exports": [
+    {
+      "name": "label",
+      "file": "units/usage/usage.mjs",
+      "line": 7,
+      "params": [
+        {
+          "name": "minutes",
+          "ts_type": "unknown",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "unknown",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "clamp",
+      "file": "units/usage/usage.mjs",
+      "line": 8,
+      "params": [
+        {
+          "name": "n",
+          "ts_type": "unknown",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "unknown",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "ms",
+      "file": "units/usage/usage.mjs",
+      "line": 9,
+      "params": [
+        {
+          "name": "v",
+          "ts_type": "unknown",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "unknown",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "backoff",
+      "file": "units/usage/usage.mjs",
+      "line": 12,
+      "params": [
+        {
+          "name": "failures",
+          "ts_type": "unknown",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "retryAfter",
+          "ts_type": "number",
+          "optional": true,
+          "rest": false
+        }
+      ],
+      "returns": "unknown",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    }
+  ],
+  "classes": [],
+  "js_only": []
+}
