@@ -1,0 +1,290 @@
+{"fn":"teamsOf","args":[{"a":"b"}],"error":"(issues ?? []).map is not a function"}
+{"fn":"teamsOf","args":[{}],"error":"(issues ?? []).map is not a function"}
+{"fn":"teamsOf","args":[["a",1]],"error":"Cannot read properties of undefined (reading 'split')"}
+{"fn":"teamsOf","args":[true],"error":"(issues ?? []).map is not a function"}
+{"fn":"teamsOf","args":[{"a":{"b":"c"}}],"error":"(issues ?? []).map is not a function"}
+{"fn":"teamsOf","args":[null],"ok":[]}
+{"fn":"teamsOf","args":[0],"error":"(issues ?? []).map is not a function"}
+{"fn":"teamsOf","args":["x"],"error":"(issues ?? []).map is not a function"}
+{"fn":"teamsOf","args":[[]],"ok":[]}
+{"fn":"teamsOf","args":[{"2":4,"10":3,"zebra":1,"apple":2,"é":5,"Apple":6}],"error":"(issues ?? []).map is not a function"}
+{"fn":"teamsOf","args":[{"n":9007199254740992,"f":1e+21,"t":0.1,"neg":-7}],"error":"(issues ?? []).map is not a function"}
+{"fn":"teamsOf","args":[[3,1,2]],"error":"Cannot read properties of undefined (reading 'split')"}
+{"fn":"issueFor","args":[["a",1],null],"error":"(branch ?? \"\").toLowerCase is not a function"}
+{"fn":"issueFor","args":[{"a":{"b":"c"}},"x"],"error":"(branch ?? \"\").toLowerCase is not a function"}
+{"fn":"issueFor","args":[0,["a",1]],"error":"(branch ?? \"\").toLowerCase is not a function"}
+{"fn":"issueFor","args":[["a",1],{"a":{"b":"c"}}],"error":"(branch ?? \"\").toLowerCase is not a function"}
+{"fn":"issueFor","args":[true,null],"error":"(branch ?? \"\").toLowerCase is not a function"}
+{"fn":"issueFor","args":[["a",1],[]],"error":"(branch ?? \"\").toLowerCase is not a function"}
+{"fn":"issueFor","args":[0,{}],"error":"(branch ?? \"\").toLowerCase is not a function"}
+{"fn":"issueFor","args":[null,null],"ok":null}
+{"fn":"issueFor","args":[[],true],"error":"(branch ?? \"\").toLowerCase is not a function"}
+{"fn":"issueFor","args":[{"a":"b"},{"a":{"b":"c"}}],"error":"(branch ?? \"\").toLowerCase is not a function"}
+{"fn":"issueFor","args":[true,{"a":"b"}],"error":"(branch ?? \"\").toLowerCase is not a function"}
+{"fn":"issueFor","args":[0,"x"],"error":"(branch ?? \"\").toLowerCase is not a function"}
+{"fn":"issueFor","args":[["a",1],true],"error":"(branch ?? \"\").toLowerCase is not a function"}
+{"fn":"issueFor","args":["x",{"a":{"b":"c"}}],"error":"(issues ?? []).find is not a function"}
+{"fn":"issueFor","args":["x",["a",1]],"error":"Cannot read properties of undefined (reading 'toLowerCase')"}
+{"fn":"issueFor","args":[{"a":"b"},{"a":"b"}],"error":"(branch ?? \"\").toLowerCase is not a function"}
+{"fn":"issueFor","args":[{"a":"b"},true],"error":"(branch ?? \"\").toLowerCase is not a function"}
+{"fn":"issueFor","args":["x",{}],"error":"(issues ?? []).find is not a function"}
+{"fn":"issueFor","args":[null,{}],"ok":null}
+{"fn":"issueFor","args":[[],{}],"error":"(branch ?? \"\").toLowerCase is not a function"}
+{"fn":"issueFor","args":[null,{"a":"b"}],"ok":null}
+{"fn":"issueFor","args":[{},true],"error":"(branch ?? \"\").toLowerCase is not a function"}
+{"fn":"issueFor","args":[{"a":{"b":"c"}},true],"error":"(branch ?? \"\").toLowerCase is not a function"}
+{"fn":"issueFor","args":["x",{"a":"b"}],"error":"(issues ?? []).find is not a function"}
+{"fn":"issueFor","args":[[],{"a":"b"}],"error":"(branch ?? \"\").toLowerCase is not a function"}
+{"fn":"issueFor","args":[["a",1],{}],"error":"(branch ?? \"\").toLowerCase is not a function"}
+{"fn":"issueFor","args":[{"a":{"b":"c"}},{}],"error":"(branch ?? \"\").toLowerCase is not a function"}
+{"fn":"issueFor","args":["x",0],"error":"(issues ?? []).find is not a function"}
+{"fn":"issueFor","args":["x",true],"error":"(issues ?? []).find is not a function"}
+{"fn":"issueFor","args":[{"a":{"b":"c"}},{"a":"b"}],"error":"(branch ?? \"\").toLowerCase is not a function"}
+{"fn":"issueFor","args":["x",[]],"ok":null}
+{"fn":"issueFor","args":[null,[]],"ok":null}
+{"fn":"issueFor","args":[{},{}],"error":"(branch ?? \"\").toLowerCase is not a function"}
+{"fn":"issueFor","args":[{"a":{"b":"c"}},null],"error":"(branch ?? \"\").toLowerCase is not a function"}
+{"fn":"issueFor","args":[null,{"a":{"b":"c"}}],"ok":null}
+{"fn":"issueFor","args":[true,{"a":{"b":"c"}}],"error":"(branch ?? \"\").toLowerCase is not a function"}
+{"fn":"issueFor","args":[0,0],"error":"(branch ?? \"\").toLowerCase is not a function"}
+{"fn":"issueFor","args":[{},null],"error":"(branch ?? \"\").toLowerCase is not a function"}
+{"fn":"issueFor","args":[{"a":"b"},{}],"error":"(branch ?? \"\").toLowerCase is not a function"}
+{"fn":"issueFor","args":[{},{"a":{"b":"c"}}],"error":"(branch ?? \"\").toLowerCase is not a function"}
+{"fn":"issueFor","args":[[],[]],"error":"(branch ?? \"\").toLowerCase is not a function"}
+{"fn":"issueFor","args":[{},0],"error":"(branch ?? \"\").toLowerCase is not a function"}
+{"fn":"issueFor","args":[{"a":"b"},null],"error":"(branch ?? \"\").toLowerCase is not a function"}
+{"fn":"issueFor","args":[{"a":{"b":"c"}},0],"error":"(branch ?? \"\").toLowerCase is not a function"}
+{"fn":"issueFor","args":[0,{"a":{"b":"c"}}],"error":"(branch ?? \"\").toLowerCase is not a function"}
+{"fn":"issueFor","args":[null,"x"],"ok":null}
+{"fn":"issueFor","args":[null,["a",1]],"ok":null}
+{"fn":"issueFor","args":[{"a":"b"},"x"],"error":"(branch ?? \"\").toLowerCase is not a function"}
+{"fn":"issueFor","args":[[],null],"error":"(branch ?? \"\").toLowerCase is not a function"}
+{"fn":"issueFor","args":[{"a":"b"},["a",1]],"error":"(branch ?? \"\").toLowerCase is not a function"}
+{"fn":"issueFor","args":[[],"x"],"error":"(branch ?? \"\").toLowerCase is not a function"}
+{"fn":"issueFor","args":[{"a":"b"},[]],"error":"(branch ?? \"\").toLowerCase is not a function"}
+{"fn":"issueFor","args":[true,true],"error":"(branch ?? \"\").toLowerCase is not a function"}
+{"fn":"issueFor","args":[{"a":{"b":"c"}},[]],"error":"(branch ?? \"\").toLowerCase is not a function"}
+{"fn":"issueFor","args":[true,[]],"error":"(branch ?? \"\").toLowerCase is not a function"}
+{"fn":"issueFor","args":[["a",1],{"a":"b"}],"error":"(branch ?? \"\").toLowerCase is not a function"}
+{"fn":"issueFor","args":[{},["a",1]],"error":"(branch ?? \"\").toLowerCase is not a function"}
+{"fn":"issueFor","args":[[],{"a":{"b":"c"}}],"error":"(branch ?? \"\").toLowerCase is not a function"}
+{"fn":"issueFor","args":[null,true],"ok":null}
+{"fn":"issueFor","args":[0,[]],"error":"(branch ?? \"\").toLowerCase is not a function"}
+{"fn":"issueFor","args":["x","x"],"error":"(issues ?? []).find is not a function"}
+{"fn":"issueFor","args":[["a",1],"x"],"error":"(branch ?? \"\").toLowerCase is not a function"}
+{"fn":"issueFor","args":[true,["a",1]],"error":"(branch ?? \"\").toLowerCase is not a function"}
+{"fn":"issueFor","args":[0,true],"error":"(branch ?? \"\").toLowerCase is not a function"}
+{"fn":"issueFor","args":[{"a":"b"},0],"error":"(branch ?? \"\").toLowerCase is not a function"}
+{"fn":"issueFor","args":[true,0],"error":"(branch ?? \"\").toLowerCase is not a function"}
+{"fn":"issueFor","args":[[],0],"error":"(branch ?? \"\").toLowerCase is not a function"}
+{"fn":"issueFor","args":[true,"x"],"error":"(branch ?? \"\").toLowerCase is not a function"}
+{"fn":"issueFor","args":[{},{"a":"b"}],"error":"(branch ?? \"\").toLowerCase is not a function"}
+{"fn":"issueFor","args":[null,0],"ok":null}
+{"fn":"issueFor","args":[0,{"a":"b"}],"error":"(branch ?? \"\").toLowerCase is not a function"}
+{"fn":"issueFor","args":[{"a":{"b":"c"}},{"a":{"b":"c"}}],"error":"(branch ?? \"\").toLowerCase is not a function"}
+{"fn":"issueFor","args":[{},[]],"error":"(branch ?? \"\").toLowerCase is not a function"}
+{"fn":"issueFor","args":[true,{}],"error":"(branch ?? \"\").toLowerCase is not a function"}
+{"fn":"issueFor","args":[{},"x"],"error":"(branch ?? \"\").toLowerCase is not a function"}
+{"fn":"issueFor","args":[[],["a",1]],"error":"(branch ?? \"\").toLowerCase is not a function"}
+{"fn":"issueFor","args":[["a",1],0],"error":"(branch ?? \"\").toLowerCase is not a function"}
+{"fn":"issueFor","args":[{"a":{"b":"c"}},["a",1]],"error":"(branch ?? \"\").toLowerCase is not a function"}
+{"fn":"issueFor","args":[["a",1],["a",1]],"error":"(branch ?? \"\").toLowerCase is not a function"}
+{"fn":"issueFor","args":["x",null],"ok":null}
+{"fn":"issueFor","args":[0,null],"error":"(branch ?? \"\").toLowerCase is not a function"}
+{"fn":"issueFor","args":["X","x"],"error":"(issues ?? []).find is not a function"}
+{"fn":"issueFor","args":["x","X"],"error":"(issues ?? []).find is not a function"}
+{"fn":"issueFor","args":[{"2":4,"10":3,"zebra":1,"apple":2,"é":5,"Apple":6},null],"error":"(branch ?? \"\").toLowerCase is not a function"}
+{"fn":"issueFor","args":[{"n":9007199254740992,"f":1e+21,"t":0.1,"neg":-7},null],"error":"(branch ?? \"\").toLowerCase is not a function"}
+{"fn":"issueFor","args":[[3,1,2],null],"error":"(branch ?? \"\").toLowerCase is not a function"}
+{"fn":"issueFor","args":[["a",1],{"2":4,"10":3,"zebra":1,"apple":2,"é":5,"Apple":6}],"error":"(branch ?? \"\").toLowerCase is not a function"}
+{"fn":"issueFor","args":[["a",1],{"n":9007199254740992,"f":1e+21,"t":0.1,"neg":-7}],"error":"(branch ?? \"\").toLowerCase is not a function"}
+{"fn":"issueFor","args":[["a",1],[3,1,2]],"error":"(branch ?? \"\").toLowerCase is not a function"}
+{"fn":"linkOf","args":[{"a":{"b":"c"}},{"a":{"b":"c"}}],"error":"Cannot read properties of undefined (reading 'toLowerCase')"}
+{"fn":"linkOf","args":[null,null],"error":"Cannot read properties of null (reading 'identifier')"}
+{"fn":"linkOf","args":[{},[]],"error":"Cannot read properties of undefined (reading 'toLowerCase')"}
+{"fn":"linkOf","args":[true,["a",1]],"error":"Cannot read properties of undefined (reading 'toLowerCase')"}
+{"fn":"linkOf","args":[true,{"a":{"b":"c"}}],"error":"Cannot read properties of undefined (reading 'toLowerCase')"}
+{"fn":"linkOf","args":[{},{"a":{"b":"c"}}],"error":"Cannot read properties of undefined (reading 'toLowerCase')"}
+{"fn":"linkOf","args":[["a",1],{}],"error":"Cannot read properties of undefined (reading 'toLowerCase')"}
+{"fn":"linkOf","args":[[],true],"error":"Cannot read properties of undefined (reading 'toLowerCase')"}
+{"fn":"linkOf","args":["x",{"a":"b"}],"error":"Cannot read properties of undefined (reading 'toLowerCase')"}
+{"fn":"linkOf","args":[null,0],"error":"Cannot read properties of null (reading 'identifier')"}
+{"fn":"linkOf","args":[[],0],"error":"Cannot read properties of undefined (reading 'toLowerCase')"}
+{"fn":"linkOf","args":[{"a":"b"},true],"error":"Cannot read properties of undefined (reading 'toLowerCase')"}
+{"fn":"linkOf","args":[true,true],"error":"Cannot read properties of undefined (reading 'toLowerCase')"}
+{"fn":"linkOf","args":[null,{}],"error":"Cannot read properties of null (reading 'identifier')"}
+{"fn":"linkOf","args":[true,[]],"error":"Cannot read properties of undefined (reading 'toLowerCase')"}
+{"fn":"linkOf","args":[true,"x"],"error":"Cannot read properties of undefined (reading 'toLowerCase')"}
+{"fn":"linkOf","args":[{"a":{"b":"c"}},["a",1]],"error":"Cannot read properties of undefined (reading 'toLowerCase')"}
+{"fn":"linkOf","args":[["a",1],null],"error":"Cannot read properties of undefined (reading 'toLowerCase')"}
+{"fn":"linkOf","args":[true,{"a":"b"}],"error":"Cannot read properties of undefined (reading 'toLowerCase')"}
+{"fn":"linkOf","args":[{"a":{"b":"c"}},0],"error":"Cannot read properties of undefined (reading 'toLowerCase')"}
+{"fn":"linkOf","args":[["a",1],[]],"error":"Cannot read properties of undefined (reading 'toLowerCase')"}
+{"fn":"linkOf","args":["x","x"],"error":"Cannot read properties of undefined (reading 'toLowerCase')"}
+{"fn":"linkOf","args":[["a",1],["a",1]],"error":"Cannot read properties of undefined (reading 'toLowerCase')"}
+{"fn":"linkOf","args":["x",0],"error":"Cannot read properties of undefined (reading 'toLowerCase')"}
+{"fn":"linkOf","args":["x",true],"error":"Cannot read properties of undefined (reading 'toLowerCase')"}
+{"fn":"linkOf","args":[0,[]],"error":"Cannot read properties of undefined (reading 'toLowerCase')"}
+{"fn":"linkOf","args":[[],{"a":"b"}],"error":"Cannot read properties of undefined (reading 'toLowerCase')"}
+{"fn":"linkOf","args":[{},"x"],"error":"Cannot read properties of undefined (reading 'toLowerCase')"}
+{"fn":"linkOf","args":["x",{}],"error":"Cannot read properties of undefined (reading 'toLowerCase')"}
+{"fn":"linkOf","args":[0,{"a":"b"}],"error":"Cannot read properties of undefined (reading 'toLowerCase')"}
+{"fn":"linkOf","args":[0,["a",1]],"error":"Cannot read properties of undefined (reading 'toLowerCase')"}
+{"fn":"linkOf","args":[true,0],"error":"Cannot read properties of undefined (reading 'toLowerCase')"}
+{"fn":"linkOf","args":[{"a":{"b":"c"}},[]],"error":"Cannot read properties of undefined (reading 'toLowerCase')"}
+{"fn":"linkOf","args":[null,["a",1]],"error":"Cannot read properties of null (reading 'identifier')"}
+{"fn":"linkOf","args":["x",["a",1]],"error":"Cannot read properties of undefined (reading 'toLowerCase')"}
+{"fn":"linkOf","args":[0,"x"],"error":"Cannot read properties of undefined (reading 'toLowerCase')"}
+{"fn":"linkOf","args":[0,true],"error":"Cannot read properties of undefined (reading 'toLowerCase')"}
+{"fn":"linkOf","args":[{"a":{"b":"c"}},true],"error":"Cannot read properties of undefined (reading 'toLowerCase')"}
+{"fn":"linkOf","args":[{"a":"b"},{"a":"b"}],"error":"Cannot read properties of undefined (reading 'toLowerCase')"}
+{"fn":"linkOf","args":[{"a":"b"},{}],"error":"Cannot read properties of undefined (reading 'toLowerCase')"}
+{"fn":"linkOf","args":["x",[]],"error":"Cannot read properties of undefined (reading 'toLowerCase')"}
+{"fn":"linkOf","args":[{},{}],"error":"Cannot read properties of undefined (reading 'toLowerCase')"}
+{"fn":"linkOf","args":[0,null],"error":"Cannot read properties of undefined (reading 'toLowerCase')"}
+{"fn":"linkOf","args":[["a",1],{"a":{"b":"c"}}],"error":"Cannot read properties of undefined (reading 'toLowerCase')"}
+{"fn":"linkOf","args":[{},{"a":"b"}],"error":"Cannot read properties of undefined (reading 'toLowerCase')"}
+{"fn":"linkOf","args":[[],{"a":{"b":"c"}}],"error":"Cannot read properties of undefined (reading 'toLowerCase')"}
+{"fn":"linkOf","args":[{"a":"b"},[]],"error":"Cannot read properties of undefined (reading 'toLowerCase')"}
+{"fn":"linkOf","args":[{"a":{"b":"c"}},"x"],"error":"Cannot read properties of undefined (reading 'toLowerCase')"}
+{"fn":"linkOf","args":[["a",1],"x"],"error":"Cannot read properties of undefined (reading 'toLowerCase')"}
+{"fn":"linkOf","args":[{"a":"b"},0],"error":"Cannot read properties of undefined (reading 'toLowerCase')"}
+{"fn":"linkOf","args":[{"a":"b"},null],"error":"Cannot read properties of undefined (reading 'toLowerCase')"}
+{"fn":"linkOf","args":[0,{}],"error":"Cannot read properties of undefined (reading 'toLowerCase')"}
+{"fn":"linkOf","args":[[],null],"error":"Cannot read properties of undefined (reading 'toLowerCase')"}
+{"fn":"linkOf","args":[[],[]],"error":"Cannot read properties of undefined (reading 'toLowerCase')"}
+{"fn":"linkOf","args":[{},true],"error":"Cannot read properties of undefined (reading 'toLowerCase')"}
+{"fn":"linkOf","args":[{"a":{"b":"c"}},null],"error":"Cannot read properties of undefined (reading 'toLowerCase')"}
+{"fn":"linkOf","args":["x",null],"error":"Cannot read properties of undefined (reading 'toLowerCase')"}
+{"fn":"linkOf","args":[null,true],"error":"Cannot read properties of null (reading 'identifier')"}
+{"fn":"linkOf","args":[true,null],"error":"Cannot read properties of undefined (reading 'toLowerCase')"}
+{"fn":"linkOf","args":[{"a":"b"},"x"],"error":"Cannot read properties of undefined (reading 'toLowerCase')"}
+{"fn":"linkOf","args":["x",{"a":{"b":"c"}}],"error":"Cannot read properties of undefined (reading 'toLowerCase')"}
+{"fn":"linkOf","args":[true,{}],"error":"Cannot read properties of undefined (reading 'toLowerCase')"}
+{"fn":"linkOf","args":[{"a":"b"},["a",1]],"error":"Cannot read properties of undefined (reading 'toLowerCase')"}
+{"fn":"linkOf","args":[null,{"a":"b"}],"error":"Cannot read properties of null (reading 'identifier')"}
+{"fn":"linkOf","args":[["a",1],0],"error":"Cannot read properties of undefined (reading 'toLowerCase')"}
+{"fn":"linkOf","args":[{"a":"b"},{"a":{"b":"c"}}],"error":"Cannot read properties of undefined (reading 'toLowerCase')"}
+{"fn":"linkOf","args":[[],"x"],"error":"Cannot read properties of undefined (reading 'toLowerCase')"}
+{"fn":"linkOf","args":[{"a":{"b":"c"}},{"a":"b"}],"error":"Cannot read properties of undefined (reading 'toLowerCase')"}
+{"fn":"linkOf","args":[null,{"a":{"b":"c"}}],"error":"Cannot read properties of null (reading 'identifier')"}
+{"fn":"linkOf","args":[0,0],"error":"Cannot read properties of undefined (reading 'toLowerCase')"}
+{"fn":"linkOf","args":[[],{}],"error":"Cannot read properties of undefined (reading 'toLowerCase')"}
+{"fn":"linkOf","args":[null,"x"],"error":"Cannot read properties of null (reading 'identifier')"}
+{"fn":"linkOf","args":[{"a":{"b":"c"}},{}],"error":"Cannot read properties of undefined (reading 'toLowerCase')"}
+{"fn":"linkOf","args":[null,[]],"error":"Cannot read properties of null (reading 'identifier')"}
+{"fn":"linkOf","args":[{},["a",1]],"error":"Cannot read properties of undefined (reading 'toLowerCase')"}
+{"fn":"linkOf","args":[0,{"a":{"b":"c"}}],"error":"Cannot read properties of undefined (reading 'toLowerCase')"}
+{"fn":"linkOf","args":[["a",1],{"a":"b"}],"error":"Cannot read properties of undefined (reading 'toLowerCase')"}
+{"fn":"linkOf","args":[["a",1],true],"error":"Cannot read properties of undefined (reading 'toLowerCase')"}
+{"fn":"linkOf","args":[[],["a",1]],"error":"Cannot read properties of undefined (reading 'toLowerCase')"}
+{"fn":"linkOf","args":[{},0],"error":"Cannot read properties of undefined (reading 'toLowerCase')"}
+{"fn":"linkOf","args":[{},null],"error":"Cannot read properties of undefined (reading 'toLowerCase')"}
+{"fn":"linkOf","args":[{"2":4,"10":3,"zebra":1,"apple":2,"é":5,"Apple":6},{"a":{"b":"c"}}],"error":"Cannot read properties of undefined (reading 'toLowerCase')"}
+{"fn":"linkOf","args":[{"n":9007199254740992,"f":1e+21,"t":0.1,"neg":-7},{"a":{"b":"c"}}],"error":"Cannot read properties of undefined (reading 'toLowerCase')"}
+{"fn":"linkOf","args":[[3,1,2],{"a":{"b":"c"}}],"error":"Cannot read properties of undefined (reading 'toLowerCase')"}
+{"fn":"linkOf","args":[{"a":{"b":"c"}},{"2":4,"10":3,"zebra":1,"apple":2,"é":5,"Apple":6}],"error":"Cannot read properties of undefined (reading 'toLowerCase')"}
+{"fn":"linkOf","args":[{"a":{"b":"c"}},{"n":9007199254740992,"f":1e+21,"t":0.1,"neg":-7}],"error":"Cannot read properties of undefined (reading 'toLowerCase')"}
+{"fn":"linkOf","args":[{"a":{"b":"c"}},[3,1,2]],"error":"Cannot read properties of undefined (reading 'toLowerCase')"}
+{"fn":"keyOf","args":[{"a":{"b":"c"}},{"a":{"b":"c"}}],"error":"(branch ?? \"\").toLowerCase is not a function"}
+{"fn":"keyOf","args":[["a",1],{}],"error":"(branch ?? \"\").toLowerCase is not a function"}
+{"fn":"keyOf","args":[["a",1],true],"error":"(branch ?? \"\").toLowerCase is not a function"}
+{"fn":"keyOf","args":[{},[]],"error":"(branch ?? \"\").toLowerCase is not a function"}
+{"fn":"keyOf","args":[{"a":"b"},0],"error":"(branch ?? \"\").toLowerCase is not a function"}
+{"fn":"keyOf","args":[{},["a",1]],"error":"(branch ?? \"\").toLowerCase is not a function"}
+{"fn":"keyOf","args":[{"a":"b"},"x"],"error":"(branch ?? \"\").toLowerCase is not a function"}
+{"fn":"keyOf","args":[0,"x"],"error":"(branch ?? \"\").toLowerCase is not a function"}
+{"fn":"keyOf","args":[{"a":"b"},{}],"error":"(branch ?? \"\").toLowerCase is not a function"}
+{"fn":"keyOf","args":[["a",1],null],"error":"(branch ?? \"\").toLowerCase is not a function"}
+{"fn":"keyOf","args":[[],0],"error":"(branch ?? \"\").toLowerCase is not a function"}
+{"fn":"keyOf","args":[{},{}],"error":"(branch ?? \"\").toLowerCase is not a function"}
+{"fn":"keyOf","args":[0,0],"error":"(branch ?? \"\").toLowerCase is not a function"}
+{"fn":"keyOf","args":[true,{}],"error":"(branch ?? \"\").toLowerCase is not a function"}
+{"fn":"keyOf","args":[null,0],"error":"(issues ?? []).map is not a function"}
+{"fn":"keyOf","args":[[],"x"],"error":"(branch ?? \"\").toLowerCase is not a function"}
+{"fn":"keyOf","args":[{"a":{"b":"c"}},["a",1]],"error":"(branch ?? \"\").toLowerCase is not a function"}
+{"fn":"keyOf","args":[[],[]],"error":"(branch ?? \"\").toLowerCase is not a function"}
+{"fn":"keyOf","args":[{"a":{"b":"c"}},{"a":"b"}],"error":"(branch ?? \"\").toLowerCase is not a function"}
+{"fn":"keyOf","args":["x",{}],"error":"(issues ?? []).find is not a function"}
+{"fn":"keyOf","args":[[],{"a":{"b":"c"}}],"error":"(branch ?? \"\").toLowerCase is not a function"}
+{"fn":"keyOf","args":[true,["a",1]],"error":"(branch ?? \"\").toLowerCase is not a function"}
+{"fn":"keyOf","args":[[],["a",1]],"error":"(branch ?? \"\").toLowerCase is not a function"}
+{"fn":"keyOf","args":[["a",1],0],"error":"(branch ?? \"\").toLowerCase is not a function"}
+{"fn":"keyOf","args":[0,{}],"error":"(branch ?? \"\").toLowerCase is not a function"}
+{"fn":"keyOf","args":[["a",1],"x"],"error":"(branch ?? \"\").toLowerCase is not a function"}
+{"fn":"keyOf","args":[[],null],"error":"(branch ?? \"\").toLowerCase is not a function"}
+{"fn":"keyOf","args":[{"a":"b"},null],"error":"(branch ?? \"\").toLowerCase is not a function"}
+{"fn":"keyOf","args":[null,"x"],"error":"(issues ?? []).map is not a function"}
+{"fn":"keyOf","args":[null,null],"ok":null}
+{"fn":"keyOf","args":[0,{"a":"b"}],"error":"(branch ?? \"\").toLowerCase is not a function"}
+{"fn":"keyOf","args":[["a",1],{"a":{"b":"c"}}],"error":"(branch ?? \"\").toLowerCase is not a function"}
+{"fn":"keyOf","args":[{"a":{"b":"c"}},null],"error":"(branch ?? \"\").toLowerCase is not a function"}
+{"fn":"keyOf","args":[true,"x"],"error":"(branch ?? \"\").toLowerCase is not a function"}
+{"fn":"keyOf","args":[null,true],"error":"(issues ?? []).map is not a function"}
+{"fn":"keyOf","args":[{"a":"b"},true],"error":"(branch ?? \"\").toLowerCase is not a function"}
+{"fn":"keyOf","args":[[],{"a":"b"}],"error":"(branch ?? \"\").toLowerCase is not a function"}
+{"fn":"keyOf","args":[null,{"a":"b"}],"error":"(issues ?? []).map is not a function"}
+{"fn":"keyOf","args":[{},0],"error":"(branch ?? \"\").toLowerCase is not a function"}
+{"fn":"keyOf","args":["x",["a",1]],"error":"Cannot read properties of undefined (reading 'toLowerCase')"}
+{"fn":"keyOf","args":[{"a":"b"},{"a":{"b":"c"}}],"error":"(branch ?? \"\").toLowerCase is not a function"}
+{"fn":"keyOf","args":["x",0],"error":"(issues ?? []).find is not a function"}
+{"fn":"keyOf","args":["x",true],"error":"(issues ?? []).find is not a function"}
+{"fn":"keyOf","args":[true,{"a":"b"}],"error":"(branch ?? \"\").toLowerCase is not a function"}
+{"fn":"keyOf","args":[["a",1],["a",1]],"error":"(branch ?? \"\").toLowerCase is not a function"}
+{"fn":"keyOf","args":[{"a":{"b":"c"}},{}],"error":"(branch ?? \"\").toLowerCase is not a function"}
+{"fn":"keyOf","args":["x","x"],"error":"(issues ?? []).find is not a function"}
+{"fn":"keyOf","args":[{"a":{"b":"c"}},true],"error":"(branch ?? \"\").toLowerCase is not a function"}
+{"fn":"keyOf","args":[true,0],"error":"(branch ?? \"\").toLowerCase is not a function"}
+{"fn":"keyOf","args":[0,{"a":{"b":"c"}}],"error":"(branch ?? \"\").toLowerCase is not a function"}
+{"fn":"keyOf","args":[[],{}],"error":"(branch ?? \"\").toLowerCase is not a function"}
+{"fn":"keyOf","args":[null,["a",1]],"error":"Cannot read properties of undefined (reading 'split')"}
+{"fn":"keyOf","args":["x",null],"ok":null}
+{"fn":"keyOf","args":["x",{"a":{"b":"c"}}],"error":"(issues ?? []).find is not a function"}
+{"fn":"keyOf","args":[0,true],"error":"(branch ?? \"\").toLowerCase is not a function"}
+{"fn":"keyOf","args":[{"a":{"b":"c"}},[]],"error":"(branch ?? \"\").toLowerCase is not a function"}
+{"fn":"keyOf","args":[true,true],"error":"(branch ?? \"\").toLowerCase is not a function"}
+{"fn":"keyOf","args":[{},"x"],"error":"(branch ?? \"\").toLowerCase is not a function"}
+{"fn":"keyOf","args":[{"a":{"b":"c"}},"x"],"error":"(branch ?? \"\").toLowerCase is not a function"}
+{"fn":"keyOf","args":[null,{}],"error":"(issues ?? []).map is not a function"}
+{"fn":"keyOf","args":[{},true],"error":"(branch ?? \"\").toLowerCase is not a function"}
+{"fn":"keyOf","args":[[],true],"error":"(branch ?? \"\").toLowerCase is not a function"}
+{"fn":"keyOf","args":[true,[]],"error":"(branch ?? \"\").toLowerCase is not a function"}
+{"fn":"keyOf","args":[{},{"a":"b"}],"error":"(branch ?? \"\").toLowerCase is not a function"}
+{"fn":"keyOf","args":[0,["a",1]],"error":"(branch ?? \"\").toLowerCase is not a function"}
+{"fn":"keyOf","args":[true,{"a":{"b":"c"}}],"error":"(branch ?? \"\").toLowerCase is not a function"}
+{"fn":"keyOf","args":[0,[]],"error":"(branch ?? \"\").toLowerCase is not a function"}
+{"fn":"keyOf","args":[["a",1],{"a":"b"}],"error":"(branch ?? \"\").toLowerCase is not a function"}
+{"fn":"keyOf","args":[["a",1],[]],"error":"(branch ?? \"\").toLowerCase is not a function"}
+{"fn":"keyOf","args":["x","X"],"error":"(issues ?? []).find is not a function"}
+{"fn":"keyOf","args":[{"a":"b"},[]],"error":"(branch ?? \"\").toLowerCase is not a function"}
+{"fn":"keyOf","args":[{"a":"b"},{"a":"b"}],"error":"(branch ?? \"\").toLowerCase is not a function"}
+{"fn":"keyOf","args":[{},null],"error":"(branch ?? \"\").toLowerCase is not a function"}
+{"fn":"keyOf","args":["x",[]],"ok":null}
+{"fn":"keyOf","args":["x",{"a":"b"}],"error":"(issues ?? []).find is not a function"}
+{"fn":"keyOf","args":[true,null],"error":"(branch ?? \"\").toLowerCase is not a function"}
+{"fn":"keyOf","args":[{},{"a":{"b":"c"}}],"error":"(branch ?? \"\").toLowerCase is not a function"}
+{"fn":"keyOf","args":[null,{"a":{"b":"c"}}],"error":"(issues ?? []).map is not a function"}
+{"fn":"keyOf","args":[{"a":{"b":"c"}},0],"error":"(branch ?? \"\").toLowerCase is not a function"}
+{"fn":"keyOf","args":[{"a":"b"},["a",1]],"error":"(branch ?? \"\").toLowerCase is not a function"}
+{"fn":"keyOf","args":[null,[]],"ok":null}
+{"fn":"keyOf","args":[0,null],"error":"(branch ?? \"\").toLowerCase is not a function"}
+{"fn":"keyOf","args":["X","x"],"error":"(issues ?? []).find is not a function"}
+{"fn":"keyOf","args":[{"2":4,"10":3,"zebra":1,"apple":2,"é":5,"Apple":6},{"a":{"b":"c"}}],"error":"(branch ?? \"\").toLowerCase is not a function"}
+{"fn":"keyOf","args":[{"n":9007199254740992,"f":1e+21,"t":0.1,"neg":-7},{"a":{"b":"c"}}],"error":"(branch ?? \"\").toLowerCase is not a function"}
+{"fn":"keyOf","args":[[3,1,2],{"a":{"b":"c"}}],"error":"(branch ?? \"\").toLowerCase is not a function"}
+{"fn":"keyOf","args":[{"a":{"b":"c"}},{"2":4,"10":3,"zebra":1,"apple":2,"é":5,"Apple":6}],"error":"(branch ?? \"\").toLowerCase is not a function"}
+{"fn":"keyOf","args":[{"a":{"b":"c"}},{"n":9007199254740992,"f":1e+21,"t":0.1,"neg":-7}],"error":"(branch ?? \"\").toLowerCase is not a function"}
+{"fn":"keyOf","args":[{"a":{"b":"c"}},[3,1,2]],"error":"(branch ?? \"\").toLowerCase is not a function"}
+{"fn":"teamsOf","args":[[{"identifier":"ENG-412","branchName":"feature/eng-412-auth","title":"Add auth"},{"identifier":"INFRA-7","branchName":null,"title":"Scale CI"},{"identifier":"ENG-99","branchName":"fix/eng-99","title":"Fix leak"}]],"ok":["eng","infra"]}
+{"fn":"issueFor","args":["feature/eng-412-auth",[{"identifier":"ENG-412","branchName":"feature/eng-412-auth","title":"Add auth"},{"identifier":"INFRA-7","branchName":null,"title":"Scale CI"},{"identifier":"ENG-99","branchName":"fix/eng-99","title":"Fix leak"}]],"ok":{"identifier":"ENG-412","branchName":"feature/eng-412-auth","title":"Add auth"}}
+{"fn":"issueFor","args":["wip/eng-99-fix-leak",[{"identifier":"ENG-412","branchName":"feature/eng-412-auth","title":"Add auth"},{"identifier":"INFRA-7","branchName":null,"title":"Scale CI"},{"identifier":"ENG-99","branchName":"fix/eng-99","title":"Fix leak"}]],"ok":{"identifier":"ENG-99","branchName":"fix/eng-99","title":"Fix leak"}}
+{"fn":"issueFor","args":["FIX/ENG-99",[{"identifier":"ENG-412","branchName":"feature/eng-412-auth","title":"Add auth"},{"identifier":"INFRA-7","branchName":null,"title":"Scale CI"},{"identifier":"ENG-99","branchName":"fix/eng-99","title":"Fix leak"}]],"ok":{"identifier":"ENG-99","branchName":"fix/eng-99","title":"Fix leak"}}
+{"fn":"issueFor","args":["main",[{"identifier":"ENG-412","branchName":"feature/eng-412-auth","title":"Add auth"},{"identifier":"INFRA-7","branchName":null,"title":"Scale CI"},{"identifier":"ENG-99","branchName":"fix/eng-99","title":"Fix leak"}]],"ok":null}
+{"fn":"issueFor","args":["",[{"identifier":"ENG-412","branchName":"feature/eng-412-auth","title":"Add auth"},{"identifier":"INFRA-7","branchName":null,"title":"Scale CI"},{"identifier":"ENG-99","branchName":"fix/eng-99","title":"Fix leak"}]],"ok":null}
+{"fn":"linkOf","args":[{"identifier":"ENG-412","branchName":"feature/eng-412-auth","title":"Add auth"},["other","feature/eng-412-auth","feature/eng-412-auth-2"]],"ok":"feature/eng-412-auth"}
+{"fn":"linkOf","args":[{"identifier":"ENG-412","branchName":null},["wip/eng-412-fix"]],"ok":"wip/eng-412-fix"}
+{"fn":"linkOf","args":[{"identifier":"ENG-412","branchName":"feature/eng-412-auth","title":"Add auth"},["main","dev"]],"ok":null}
+{"fn":"keyOf","args":["feature/eng-412-auth",[{"identifier":"ENG-412","branchName":"feature/eng-412-auth","title":"Add auth"},{"identifier":"INFRA-7","branchName":null,"title":"Scale CI"},{"identifier":"ENG-99","branchName":"fix/eng-99","title":"Fix leak"}]],"ok":"ENG-412"}
+{"fn":"keyOf","args":["eng-500-fix",[{"identifier":"ENG-412","branchName":"feature/eng-412-auth","title":"Add auth"},{"identifier":"INFRA-7","branchName":null,"title":"Scale CI"},{"identifier":"ENG-99","branchName":"fix/eng-99","title":"Fix leak"}]],"ok":"ENG-500"}
+{"fn":"keyOf","args":["fix/eng-501-crash",[{"identifier":"ENG-412","branchName":"feature/eng-412-auth","title":"Add auth"},{"identifier":"INFRA-7","branchName":null,"title":"Scale CI"},{"identifier":"ENG-99","branchName":"fix/eng-99","title":"Fix leak"}]],"ok":"ENG-501"}
+{"fn":"keyOf","args":["main",[{"identifier":"ENG-412","branchName":"feature/eng-412-auth","title":"Add auth"},{"identifier":"INFRA-7","branchName":null,"title":"Scale CI"},{"identifier":"ENG-99","branchName":"fix/eng-99","title":"Fix leak"}]],"ok":null}
