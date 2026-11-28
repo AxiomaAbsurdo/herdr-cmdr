@@ -1,0 +1,19 @@
+{
+  "unit": "units/",
+  "files": 2,
+  "fingerprint": "4d4f428ee9f745fe",
+  "cases": 195,
+  "cases_hash": "a2da9e2c8c510707",
+  "coverage": {
+    "lines": 25,
+    "reached": 25,
+    "files": [
+      {
+        "file": "units/settings.mjs",
+        "lines": 25,
+        "reached": 25,
+        "missed": ""
+      }
+    ]
+  }
+}

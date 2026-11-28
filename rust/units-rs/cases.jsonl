@@ -1,0 +1,195 @@
+{"fn":"withDefaults","args":[["a",1]],"ok":{"repoRoots":null,"github":{"enabled":true,"everyMin":3,"reviews":"direct"},"linear":{"enabled":true,"everyMin":15,"hours":[7,22],"model":"haiku"},"slack":{"enabled":false,"everyMin":60,"hours":[9,19],"model":"sonnet"},"standup":{"enabled":false,"times":[23],"weekdaysOnly":true,"cutover":18,"model":"sonnet"},"usage":{"claude":true,"codex":true},"demo":false}}
+{"fn":"withDefaults","args":[{"a":{"b":"c"}}],"ok":{"repoRoots":null,"github":{"enabled":true,"everyMin":3,"reviews":"direct"},"linear":{"enabled":true,"everyMin":15,"hours":[7,22],"model":"haiku"},"slack":{"enabled":false,"everyMin":60,"hours":[9,19],"model":"sonnet"},"standup":{"enabled":false,"times":[23],"weekdaysOnly":true,"cutover":18,"model":"sonnet"},"usage":{"claude":true,"codex":true},"demo":false}}
+{"fn":"withDefaults","args":[0],"ok":{"repoRoots":null,"github":{"enabled":true,"everyMin":3,"reviews":"direct"},"linear":{"enabled":true,"everyMin":15,"hours":[7,22],"model":"haiku"},"slack":{"enabled":false,"everyMin":60,"hours":[9,19],"model":"sonnet"},"standup":{"enabled":false,"times":[23],"weekdaysOnly":true,"cutover":18,"model":"sonnet"},"usage":{"claude":true,"codex":true},"demo":false}}
+{"fn":"withDefaults","args":[null],"ok":{"repoRoots":null,"github":{"enabled":true,"everyMin":3,"reviews":"direct"},"linear":{"enabled":true,"everyMin":15,"hours":[7,22],"model":"haiku"},"slack":{"enabled":false,"everyMin":60,"hours":[9,19],"model":"sonnet"},"standup":{"enabled":false,"times":[23],"weekdaysOnly":true,"cutover":18,"model":"sonnet"},"usage":{"claude":true,"codex":true},"demo":false}}
+{"fn":"withDefaults","args":[{"a":"b"}],"ok":{"repoRoots":null,"github":{"enabled":true,"everyMin":3,"reviews":"direct"},"linear":{"enabled":true,"everyMin":15,"hours":[7,22],"model":"haiku"},"slack":{"enabled":false,"everyMin":60,"hours":[9,19],"model":"sonnet"},"standup":{"enabled":false,"times":[23],"weekdaysOnly":true,"cutover":18,"model":"sonnet"},"usage":{"claude":true,"codex":true},"demo":false}}
+{"fn":"withDefaults","args":[true],"ok":{"repoRoots":null,"github":{"enabled":true,"everyMin":3,"reviews":"direct"},"linear":{"enabled":true,"everyMin":15,"hours":[7,22],"model":"haiku"},"slack":{"enabled":false,"everyMin":60,"hours":[9,19],"model":"sonnet"},"standup":{"enabled":false,"times":[23],"weekdaysOnly":true,"cutover":18,"model":"sonnet"},"usage":{"claude":true,"codex":true},"demo":false}}
+{"fn":"withDefaults","args":[[]],"ok":{"repoRoots":null,"github":{"enabled":true,"everyMin":3,"reviews":"direct"},"linear":{"enabled":true,"everyMin":15,"hours":[7,22],"model":"haiku"},"slack":{"enabled":false,"everyMin":60,"hours":[9,19],"model":"sonnet"},"standup":{"enabled":false,"times":[23],"weekdaysOnly":true,"cutover":18,"model":"sonnet"},"usage":{"claude":true,"codex":true},"demo":false}}
+{"fn":"withDefaults","args":["x"],"ok":{"repoRoots":null,"github":{"enabled":true,"everyMin":3,"reviews":"direct"},"linear":{"enabled":true,"everyMin":15,"hours":[7,22],"model":"haiku"},"slack":{"enabled":false,"everyMin":60,"hours":[9,19],"model":"sonnet"},"standup":{"enabled":false,"times":[23],"weekdaysOnly":true,"cutover":18,"model":"sonnet"},"usage":{"claude":true,"codex":true},"demo":false}}
+{"fn":"withDefaults","args":[{}],"ok":{"repoRoots":null,"github":{"enabled":true,"everyMin":3,"reviews":"direct"},"linear":{"enabled":true,"everyMin":15,"hours":[7,22],"model":"haiku"},"slack":{"enabled":false,"everyMin":60,"hours":[9,19],"model":"sonnet"},"standup":{"enabled":false,"times":[23],"weekdaysOnly":true,"cutover":18,"model":"sonnet"},"usage":{"claude":true,"codex":true},"demo":false}}
+{"fn":"withDefaults","args":[{"2":4,"10":3,"zebra":1,"apple":2,"é":5,"Apple":6}],"ok":{"repoRoots":null,"github":{"enabled":true,"everyMin":3,"reviews":"direct"},"linear":{"enabled":true,"everyMin":15,"hours":[7,22],"model":"haiku"},"slack":{"enabled":false,"everyMin":60,"hours":[9,19],"model":"sonnet"},"standup":{"enabled":false,"times":[23],"weekdaysOnly":true,"cutover":18,"model":"sonnet"},"usage":{"claude":true,"codex":true},"demo":false}}
+{"fn":"withDefaults","args":[{"n":9007199254740992,"f":1e+21,"t":0.1,"neg":-7}],"ok":{"repoRoots":null,"github":{"enabled":true,"everyMin":3,"reviews":"direct"},"linear":{"enabled":true,"everyMin":15,"hours":[7,22],"model":"haiku"},"slack":{"enabled":false,"everyMin":60,"hours":[9,19],"model":"sonnet"},"standup":{"enabled":false,"times":[23],"weekdaysOnly":true,"cutover":18,"model":"sonnet"},"usage":{"claude":true,"codex":true},"demo":false}}
+{"fn":"withDefaults","args":[[3,1,2]],"ok":{"repoRoots":null,"github":{"enabled":true,"everyMin":3,"reviews":"direct"},"linear":{"enabled":true,"everyMin":15,"hours":[7,22],"model":"haiku"},"slack":{"enabled":false,"everyMin":60,"hours":[9,19],"model":"sonnet"},"standup":{"enabled":false,"times":[23],"weekdaysOnly":true,"cutover":18,"model":"sonnet"},"usage":{"claude":true,"codex":true},"demo":false}}
+{"fn":"patch","args":[[],0],"ok":{}}
+{"fn":"patch","args":["x",{"a":"b"}],"ok":{"0":"x","a":"b"}}
+{"fn":"patch","args":["x",true],"ok":{"0":"x"}}
+{"fn":"patch","args":[[],["a",1]],"ok":{"0":"a","1":1}}
+{"fn":"patch","args":[["a",1],true],"ok":{"0":"a","1":1}}
+{"fn":"patch","args":[{"a":"b"},[]],"ok":{"a":"b"}}
+{"fn":"patch","args":[{"a":"b"},0],"ok":{"a":"b"}}
+{"fn":"patch","args":[{"a":"b"},{"a":"b"}],"ok":{"a":"b"}}
+{"fn":"patch","args":[["a",1],{}],"ok":{"0":"a","1":1}}
+{"fn":"patch","args":[{},true],"ok":{}}
+{"fn":"patch","args":[null,0],"ok":{}}
+{"fn":"patch","args":[true,{"a":"b"}],"ok":{"a":"b"}}
+{"fn":"patch","args":[["a",1],[]],"ok":{"0":"a","1":1}}
+{"fn":"patch","args":[[],[]],"ok":{}}
+{"fn":"patch","args":[{},0],"ok":{}}
+{"fn":"patch","args":[0,{"a":{"b":"c"}}],"ok":{"a":{"b":"c"}}}
+{"fn":"patch","args":[{"a":{"b":"c"}},[]],"ok":{"a":{"b":"c"}}}
+{"fn":"patch","args":[{"a":{"b":"c"}},["a",1]],"ok":{"0":"a","1":1,"a":{"b":"c"}}}
+{"fn":"patch","args":[0,0],"ok":{}}
+{"fn":"patch","args":[{"a":"b"},true],"ok":{"a":"b"}}
+{"fn":"patch","args":[{},{}],"ok":{}}
+{"fn":"patch","args":[{"a":"b"},["a",1]],"ok":{"0":"a","1":1,"a":"b"}}
+{"fn":"patch","args":[true,"x"],"ok":{"0":"x"}}
+{"fn":"patch","args":[{"a":{"b":"c"}},null],"ok":{"a":{"b":"c"}}}
+{"fn":"patch","args":[true,{}],"ok":{}}
+{"fn":"patch","args":[["a",1],["a",1]],"ok":{"0":"a","1":1}}
+{"fn":"patch","args":[[],{"a":"b"}],"ok":{"a":"b"}}
+{"fn":"patch","args":[[],{"a":{"b":"c"}}],"ok":{"a":{"b":"c"}}}
+{"fn":"patch","args":[0,true],"ok":{}}
+{"fn":"patch","args":[null,"x"],"ok":{"0":"x"}}
+{"fn":"patch","args":["x",null],"ok":{"0":"x"}}
+{"fn":"patch","args":["x",[]],"ok":{"0":"x"}}
+{"fn":"patch","args":[["a",1],{"a":{"b":"c"}}],"ok":{"0":"a","1":1,"a":{"b":"c"}}}
+{"fn":"patch","args":[{"a":{"b":"c"}},0],"ok":{"a":{"b":"c"}}}
+{"fn":"patch","args":[{"a":{"b":"c"}},{"a":"b"}],"ok":{"a":"b"}}
+{"fn":"patch","args":[{},null],"ok":{}}
+{"fn":"patch","args":[null,true],"ok":{}}
+{"fn":"patch","args":["x",0],"ok":{"0":"x"}}
+{"fn":"patch","args":[{},{"a":"b"}],"ok":{"a":"b"}}
+{"fn":"patch","args":[{},[]],"ok":{}}
+{"fn":"patch","args":[null,{"a":"b"}],"ok":{"a":"b"}}
+{"fn":"patch","args":[["a",1],0],"ok":{"0":"a","1":1}}
+{"fn":"patch","args":[null,[]],"ok":{}}
+{"fn":"patch","args":[[],{}],"ok":{}}
+{"fn":"patch","args":[{"a":"b"},"x"],"ok":{"0":"x","a":"b"}}
+{"fn":"patch","args":[["a",1],null],"ok":{"0":"a","1":1}}
+{"fn":"patch","args":[true,{"a":{"b":"c"}}],"ok":{"a":{"b":"c"}}}
+{"fn":"patch","args":[{},["a",1]],"ok":{"0":"a","1":1}}
+{"fn":"patch","args":[0,"x"],"ok":{"0":"x"}}
+{"fn":"patch","args":[{},"x"],"ok":{"0":"x"}}
+{"fn":"patch","args":[[],"x"],"ok":{"0":"x"}}
+{"fn":"patch","args":[{"a":"b"},null],"ok":{"a":"b"}}
+{"fn":"patch","args":[{"a":{"b":"c"}},"x"],"ok":{"0":"x","a":{"b":"c"}}}
+{"fn":"patch","args":[0,{"a":"b"}],"ok":{"a":"b"}}
+{"fn":"patch","args":[0,[]],"ok":{}}
+{"fn":"patch","args":[[],true],"ok":{}}
+{"fn":"patch","args":[{"a":{"b":"c"}},true],"ok":{"a":{"b":"c"}}}
+{"fn":"patch","args":[{"a":"b"},{}],"ok":{"a":"b"}}
+{"fn":"patch","args":[{"a":{"b":"c"}},{}],"ok":{"a":{"b":"c"}}}
+{"fn":"patch","args":[0,{}],"ok":{}}
+{"fn":"patch","args":["x",{}],"ok":{"0":"x"}}
+{"fn":"patch","args":[["a",1],{"a":"b"}],"ok":{"0":"a","1":1,"a":"b"}}
+{"fn":"patch","args":[null,{}],"ok":{}}
+{"fn":"patch","args":[null,{"a":{"b":"c"}}],"error":"Cannot read properties of null (reading 'a')"}
+{"fn":"patch","args":["x",{"a":{"b":"c"}}],"ok":{"0":"x","a":{"b":"c"}}}
+{"fn":"patch","args":[true,true],"ok":{}}
+{"fn":"patch","args":[["a",1],"x"],"ok":{"0":"x","1":1}}
+{"fn":"patch","args":[true,null],"ok":{}}
+{"fn":"patch","args":[true,[]],"ok":{}}
+{"fn":"patch","args":[{"a":{"b":"c"}},{"a":{"b":"c"}}],"ok":{"a":{"b":"c"}}}
+{"fn":"patch","args":[{"a":"b"},{"a":{"b":"c"}}],"ok":{"a":{"b":"c"}}}
+{"fn":"patch","args":[true,0],"ok":{}}
+{"fn":"patch","args":[null,["a",1]],"ok":{"0":"a","1":1}}
+{"fn":"patch","args":[true,["a",1]],"ok":{"0":"a","1":1}}
+{"fn":"patch","args":[null,null],"ok":{}}
+{"fn":"patch","args":[{},{"a":{"b":"c"}}],"ok":{"a":{"b":"c"}}}
+{"fn":"patch","args":["x",["a",1]],"ok":{"0":"a","1":1}}
+{"fn":"patch","args":[0,null],"ok":{}}
+{"fn":"patch","args":["x","x"],"ok":{"0":"x"}}
+{"fn":"patch","args":[0,["a",1]],"ok":{"0":"a","1":1}}
+{"fn":"patch","args":[[],null],"ok":{}}
+{"fn":"patch","args":["x","X"],"ok":{"0":"X"}}
+{"fn":"patch","args":["X","x"],"ok":{"0":"x"}}
+{"fn":"patch","args":[{"2":4,"10":3,"zebra":1,"apple":2,"é":5,"Apple":6},0],"ok":{"2":4,"10":3,"zebra":1,"apple":2,"é":5,"Apple":6}}
+{"fn":"patch","args":[{"n":9007199254740992,"f":1e+21,"t":0.1,"neg":-7},0],"ok":{"n":9007199254740992,"f":1e+21,"t":0.1,"neg":-7}}
+{"fn":"patch","args":[[3,1,2],0],"ok":{"0":3,"1":1,"2":2}}
+{"fn":"patch","args":[[],{"2":4,"10":3,"zebra":1,"apple":2,"é":5,"Apple":6}],"ok":{"2":4,"10":3,"zebra":1,"apple":2,"é":5,"Apple":6}}
+{"fn":"patch","args":[[],{"n":9007199254740992,"f":1e+21,"t":0.1,"neg":-7}],"ok":{"n":9007199254740992,"f":1e+21,"t":0.1,"neg":-7}}
+{"fn":"patch","args":[[],[3,1,2]],"ok":{"0":3,"1":1,"2":2}}
+{"fn":"inHours","args":[[],["a",1]],"ok":true}
+{"fn":"inHours","args":[[],{"a":{"b":"c"}}],"error":"object is not iterable (cannot read property Symbol(Symbol.iterator))"}
+{"fn":"inHours","args":[null,0],"error":"number 0 is not iterable (cannot read property Symbol(Symbol.iterator))"}
+{"fn":"inHours","args":[null,"x"],"ok":false}
+{"fn":"inHours","args":[0,0],"error":"number 0 is not iterable (cannot read property Symbol(Symbol.iterator))"}
+{"fn":"inHours","args":[[],{}],"error":"object is not iterable (cannot read property Symbol(Symbol.iterator))"}
+{"fn":"inHours","args":[{"a":{"b":"c"}},[]],"ok":false}
+{"fn":"inHours","args":[{},{"a":"b"}],"error":"object is not iterable (cannot read property Symbol(Symbol.iterator))"}
+{"fn":"inHours","args":[{"a":"b"},[]],"ok":false}
+{"fn":"inHours","args":[null,{"a":"b"}],"error":"object is not iterable (cannot read property Symbol(Symbol.iterator))"}
+{"fn":"inHours","args":[0,"x"],"ok":false}
+{"fn":"inHours","args":[0,[]],"ok":false}
+{"fn":"inHours","args":[0,["a",1]],"ok":true}
+{"fn":"inHours","args":[["a",1],null],"error":"object null is not iterable (cannot read property Symbol(Symbol.iterator))"}
+{"fn":"inHours","args":[{},[]],"ok":false}
+{"fn":"inHours","args":[0,null],"error":"object null is not iterable (cannot read property Symbol(Symbol.iterator))"}
+{"fn":"inHours","args":[{},0],"error":"number 0 is not iterable (cannot read property Symbol(Symbol.iterator))"}
+{"fn":"inHours","args":[null,[]],"ok":false}
+{"fn":"inHours","args":[true,true],"error":"boolean true is not iterable (cannot read property Symbol(Symbol.iterator))"}
+{"fn":"inHours","args":[0,{}],"error":"object is not iterable (cannot read property Symbol(Symbol.iterator))"}
+{"fn":"inHours","args":[{},null],"error":"object null is not iterable (cannot read property Symbol(Symbol.iterator))"}
+{"fn":"inHours","args":[{},["a",1]],"ok":false}
+{"fn":"inHours","args":[[],[]],"ok":false}
+{"fn":"inHours","args":[{"a":"b"},{"a":{"b":"c"}}],"error":"object is not iterable (cannot read property Symbol(Symbol.iterator))"}
+{"fn":"inHours","args":[null,{"a":{"b":"c"}}],"error":"object is not iterable (cannot read property Symbol(Symbol.iterator))"}
+{"fn":"inHours","args":["x",true],"error":"boolean true is not iterable (cannot read property Symbol(Symbol.iterator))"}
+{"fn":"inHours","args":[true,0],"error":"number 0 is not iterable (cannot read property Symbol(Symbol.iterator))"}
+{"fn":"inHours","args":[{"a":{"b":"c"}},0],"error":"number 0 is not iterable (cannot read property Symbol(Symbol.iterator))"}
+{"fn":"inHours","args":[[],"x"],"ok":false}
+{"fn":"inHours","args":[[],{"a":"b"}],"error":"object is not iterable (cannot read property Symbol(Symbol.iterator))"}
+{"fn":"inHours","args":[null,null],"error":"object null is not iterable (cannot read property Symbol(Symbol.iterator))"}
+{"fn":"inHours","args":[{"a":"b"},true],"error":"boolean true is not iterable (cannot read property Symbol(Symbol.iterator))"}
+{"fn":"inHours","args":[{},"x"],"ok":false}
+{"fn":"inHours","args":[{},{"a":{"b":"c"}}],"error":"object is not iterable (cannot read property Symbol(Symbol.iterator))"}
+{"fn":"inHours","args":[{"a":{"b":"c"}},null],"error":"object null is not iterable (cannot read property Symbol(Symbol.iterator))"}
+{"fn":"inHours","args":[true,"x"],"ok":false}
+{"fn":"inHours","args":[["a",1],true],"error":"boolean true is not iterable (cannot read property Symbol(Symbol.iterator))"}
+{"fn":"inHours","args":[{"a":"b"},"x"],"ok":false}
+{"fn":"inHours","args":[0,{"a":"b"}],"error":"object is not iterable (cannot read property Symbol(Symbol.iterator))"}
+{"fn":"inHours","args":[["a",1],[]],"ok":false}
+{"fn":"inHours","args":[["a",1],{}],"error":"object is not iterable (cannot read property Symbol(Symbol.iterator))"}
+{"fn":"inHours","args":["x",["a",1]],"ok":true}
+{"fn":"inHours","args":[null,{}],"error":"object is not iterable (cannot read property Symbol(Symbol.iterator))"}
+{"fn":"inHours","args":[{},true],"error":"boolean true is not iterable (cannot read property Symbol(Symbol.iterator))"}
+{"fn":"inHours","args":["x",[]],"ok":false}
+{"fn":"inHours","args":[0,{"a":{"b":"c"}}],"error":"object is not iterable (cannot read property Symbol(Symbol.iterator))"}
+{"fn":"inHours","args":[{"a":"b"},["a",1]],"ok":false}
+{"fn":"inHours","args":[true,{"a":"b"}],"error":"object is not iterable (cannot read property Symbol(Symbol.iterator))"}
+{"fn":"inHours","args":["x",{}],"error":"object is not iterable (cannot read property Symbol(Symbol.iterator))"}
+{"fn":"inHours","args":[{"a":"b"},0],"error":"number 0 is not iterable (cannot read property Symbol(Symbol.iterator))"}
+{"fn":"inHours","args":[true,{}],"error":"object is not iterable (cannot read property Symbol(Symbol.iterator))"}
+{"fn":"inHours","args":["x",null],"error":"object null is not iterable (cannot read property Symbol(Symbol.iterator))"}
+{"fn":"inHours","args":[{"a":{"b":"c"}},{}],"error":"object is not iterable (cannot read property Symbol(Symbol.iterator))"}
+{"fn":"inHours","args":[0,true],"error":"boolean true is not iterable (cannot read property Symbol(Symbol.iterator))"}
+{"fn":"inHours","args":[["a",1],"x"],"ok":false}
+{"fn":"inHours","args":[true,["a",1]],"ok":false}
+{"fn":"inHours","args":[null,true],"error":"boolean true is not iterable (cannot read property Symbol(Symbol.iterator))"}
+{"fn":"inHours","args":[[],true],"error":"boolean true is not iterable (cannot read property Symbol(Symbol.iterator))"}
+{"fn":"inHours","args":[true,{"a":{"b":"c"}}],"error":"object is not iterable (cannot read property Symbol(Symbol.iterator))"}
+{"fn":"inHours","args":["x",{"a":{"b":"c"}}],"error":"object is not iterable (cannot read property Symbol(Symbol.iterator))"}
+{"fn":"inHours","args":[true,null],"error":"object null is not iterable (cannot read property Symbol(Symbol.iterator))"}
+{"fn":"inHours","args":[["a",1],{"a":"b"}],"error":"object is not iterable (cannot read property Symbol(Symbol.iterator))"}
+{"fn":"inHours","args":[{},{}],"error":"object is not iterable (cannot read property Symbol(Symbol.iterator))"}
+{"fn":"inHours","args":[null,["a",1]],"ok":true}
+{"fn":"inHours","args":[{"a":{"b":"c"}},true],"error":"boolean true is not iterable (cannot read property Symbol(Symbol.iterator))"}
+{"fn":"inHours","args":[{"a":"b"},{"a":"b"}],"error":"object is not iterable (cannot read property Symbol(Symbol.iterator))"}
+{"fn":"inHours","args":[["a",1],{"a":{"b":"c"}}],"error":"object is not iterable (cannot read property Symbol(Symbol.iterator))"}
+{"fn":"inHours","args":[{"a":{"b":"c"}},"x"],"ok":false}
+{"fn":"inHours","args":[{"a":{"b":"c"}},{"a":"b"}],"error":"object is not iterable (cannot read property Symbol(Symbol.iterator))"}
+{"fn":"inHours","args":[{"a":{"b":"c"}},["a",1]],"ok":false}
+{"fn":"inHours","args":[[],0],"error":"number 0 is not iterable (cannot read property Symbol(Symbol.iterator))"}
+{"fn":"inHours","args":[["a",1],["a",1]],"ok":true}
+{"fn":"inHours","args":["x",0],"error":"number 0 is not iterable (cannot read property Symbol(Symbol.iterator))"}
+{"fn":"inHours","args":[["a",1],0],"error":"number 0 is not iterable (cannot read property Symbol(Symbol.iterator))"}
+{"fn":"inHours","args":[true,[]],"ok":false}
+{"fn":"inHours","args":[{"a":"b"},null],"error":"object null is not iterable (cannot read property Symbol(Symbol.iterator))"}
+{"fn":"inHours","args":["x",{"a":"b"}],"error":"object is not iterable (cannot read property Symbol(Symbol.iterator))"}
+{"fn":"inHours","args":[[],null],"error":"object null is not iterable (cannot read property Symbol(Symbol.iterator))"}
+{"fn":"inHours","args":[{"a":"b"},{}],"error":"object is not iterable (cannot read property Symbol(Symbol.iterator))"}
+{"fn":"inHours","args":["x","x"],"ok":true}
+{"fn":"inHours","args":[{"a":{"b":"c"}},{"a":{"b":"c"}}],"error":"object is not iterable (cannot read property Symbol(Symbol.iterator))"}
+{"fn":"inHours","args":["x","X"],"ok":true}
+{"fn":"inHours","args":["X","x"],"ok":false}
+{"fn":"inHours","args":[{"2":4,"10":3,"zebra":1,"apple":2,"é":5,"Apple":6},["a",1]],"ok":false}
+{"fn":"inHours","args":[{"n":9007199254740992,"f":1e+21,"t":0.1,"neg":-7},["a",1]],"ok":false}
+{"fn":"inHours","args":[[3,1,2],["a",1]],"ok":false}
+{"fn":"inHours","args":[[],{"2":4,"10":3,"zebra":1,"apple":2,"é":5,"Apple":6}],"error":"object is not iterable (cannot read property Symbol(Symbol.iterator))"}
+{"fn":"inHours","args":[[],{"n":9007199254740992,"f":1e+21,"t":0.1,"neg":-7}],"error":"object is not iterable (cannot read property Symbol(Symbol.iterator))"}
+{"fn":"inHours","args":[[],[3,1,2]],"ok":true}
+{"fn":"withDefaults","args":[{}],"ok":{"repoRoots":null,"github":{"enabled":true,"everyMin":3,"reviews":"direct"},"linear":{"enabled":true,"everyMin":15,"hours":[7,22],"model":"haiku"},"slack":{"enabled":false,"everyMin":60,"hours":[9,19],"model":"sonnet"},"standup":{"enabled":false,"times":[23],"weekdaysOnly":true,"cutover":18,"model":"sonnet"},"usage":{"claude":true,"codex":true},"demo":false}}
+{"fn":"withDefaults","args":[{"github":{"enabled":false}}],"ok":{"repoRoots":null,"github":{"enabled":false,"everyMin":3,"reviews":"direct"},"linear":{"enabled":true,"everyMin":15,"hours":[7,22],"model":"haiku"},"slack":{"enabled":false,"everyMin":60,"hours":[9,19],"model":"sonnet"},"standup":{"enabled":false,"times":[23],"weekdaysOnly":true,"cutover":18,"model":"sonnet"},"usage":{"claude":true,"codex":true},"demo":false}}
+{"fn":"withDefaults","args":[{"repoRoots":["/a"],"demo":true}],"ok":{"repoRoots":["/a"],"github":{"enabled":true,"everyMin":3,"reviews":"direct"},"linear":{"enabled":true,"everyMin":15,"hours":[7,22],"model":"haiku"},"slack":{"enabled":false,"everyMin":60,"hours":[9,19],"model":"sonnet"},"standup":{"enabled":false,"times":[23],"weekdaysOnly":true,"cutover":18,"model":"sonnet"},"usage":{"claude":true,"codex":true},"demo":true}}
+{"fn":"patch","args":[{"repoRoots":null,"github":{"enabled":true,"everyMin":3,"reviews":"direct"},"linear":{"enabled":true,"everyMin":15,"hours":[7,22],"model":"haiku"},"slack":{"enabled":false,"everyMin":60,"hours":[9,19],"model":"sonnet"},"standup":{"enabled":false,"times":[23],"weekdaysOnly":true,"cutover":18,"model":"sonnet"},"usage":{"claude":true,"codex":true},"demo":false},{"github":{"everyMin":5},"repoRoots":["/x"]}],"ok":{"repoRoots":["/x"],"github":{"enabled":true,"everyMin":5,"reviews":"direct"},"linear":{"enabled":true,"everyMin":15,"hours":[7,22],"model":"haiku"},"slack":{"enabled":false,"everyMin":60,"hours":[9,19],"model":"sonnet"},"standup":{"enabled":false,"times":[23],"weekdaysOnly":true,"cutover":18,"model":"sonnet"},"usage":{"claude":true,"codex":true},"demo":false}}
+{"fn":"patch","args":[{"repoRoots":null,"github":{"enabled":true,"everyMin":3,"reviews":"direct"},"linear":{"enabled":true,"everyMin":15,"hours":[7,22],"model":"haiku"},"slack":{"enabled":false,"everyMin":60,"hours":[9,19],"model":"sonnet"},"standup":{"enabled":false,"times":[23],"weekdaysOnly":true,"cutover":18,"model":"sonnet"},"usage":{"claude":true,"codex":true},"demo":false},{"demo":true}],"ok":{"repoRoots":null,"github":{"enabled":true,"everyMin":3,"reviews":"direct"},"linear":{"enabled":true,"everyMin":15,"hours":[7,22],"model":"haiku"},"slack":{"enabled":false,"everyMin":60,"hours":[9,19],"model":"sonnet"},"standup":{"enabled":false,"times":[23],"weekdaysOnly":true,"cutover":18,"model":"sonnet"},"usage":{"claude":true,"codex":true},"demo":true}}
