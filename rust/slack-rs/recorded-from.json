@@ -1,0 +1,19 @@
+{
+  "unit": "units/slack/",
+  "files": 2,
+  "fingerprint": "58c3a2aad5d511a9",
+  "cases": 527,
+  "cases_hash": "82583bf7fd572eb8",
+  "coverage": {
+    "lines": 56,
+    "reached": 56,
+    "files": [
+      {
+        "file": "units/slack/slack.mjs",
+        "lines": 56,
+        "reached": 56,
+        "missed": ""
+      }
+    ]
+  }
+}

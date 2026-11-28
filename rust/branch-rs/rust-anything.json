@@ -1,0 +1,102 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "/home/axioma/.treehouse/herdr-cmdr-88ff3a/5/herdr-cmdr",
+  "unit": "units/branch/",
+  "language": "ts",
+  "kind": "napi",
+  "crate_name": "branch-rs",
+  "exports": [
+    {
+      "name": "teamsOf",
+      "file": "units/branch/branch.mjs",
+      "line": 7,
+      "params": [
+        {
+          "name": "issues",
+          "ts_type": "unknown",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "unknown",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "issueFor",
+      "file": "units/branch/branch.mjs",
+      "line": 12,
+      "params": [
+        {
+          "name": "branch",
+          "ts_type": "unknown",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "issues",
+          "ts_type": "unknown",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "unknown",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "linkOf",
+      "file": "units/branch/branch.mjs",
+      "line": 20,
+      "params": [
+        {
+          "name": "issue",
+          "ts_type": "unknown",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "branches",
+          "ts_type": "unknown",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "unknown",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "keyOf",
+      "file": "units/branch/branch.mjs",
+      "line": 27,
+      "params": [
+        {
+          "name": "branch",
+          "ts_type": "unknown",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "issues",
+          "ts_type": "unknown",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "unknown",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    }
+  ],
+  "classes": [],
+  "js_only": []
+}

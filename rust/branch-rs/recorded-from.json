@@ -1,0 +1,19 @@
+{
+  "unit": "units/branch/",
+  "files": 2,
+  "fingerprint": "981e078bc6c09dfc",
+  "cases": 290,
+  "cases_hash": "8ed62adc229b4f4a",
+  "coverage": {
+    "lines": 33,
+    "reached": 33,
+    "files": [
+      {
+        "file": "units/branch/branch.mjs",
+        "lines": 33,
+        "reached": 33,
+        "missed": ""
+      }
+    ]
+  }
+}

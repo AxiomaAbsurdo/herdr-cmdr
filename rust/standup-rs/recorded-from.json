@@ -1,0 +1,19 @@
+{
+  "unit": "units/standup/",
+  "files": 2,
+  "fingerprint": "065804508782f2bb",
+  "cases": 793,
+  "cases_hash": "bec394e456b0ee5e",
+  "coverage": {
+    "lines": 71,
+    "reached": 71,
+    "files": [
+      {
+        "file": "units/standup/standup.mjs",
+        "lines": 71,
+        "reached": 71,
+        "missed": ""
+      }
+    ]
+  }
+}
